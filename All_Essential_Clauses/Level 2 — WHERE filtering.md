@@ -48,20 +48,35 @@ where score<500
 
 18. A business wants to exclude customers with a score of zero. Write a query that returns the remaining customers' names, countries, and scores.
 ```sql
-    select *
+    select first_name, countries, scores
     from customers
     where score != 0
 ```
 
 19. A query returns all customers when you expected only German customers. Find and fix the mistake:
+    ``` sql
+        SELECT *
+        FROM customers
+        WHERE country = Germany;
+    ```
+
+    ANS. Mistakes in here - "WHERE country = Germany", Germany is a string so string should ''(single comma cotation)
+
 ```sql
     SELECT *
     FROM customers
-    WHERE country = Germany;
+    WHERE country = 'Germany';
 ```
-    ANS. Mistakes in here - "WHERE country = Germany", Germany is a string so string should ''(single comma cotation)
-    ```sql
+
+20. A business wants to see customers with scores below 600, but the query below returns the wrong result. Correct it.
+``` sql
     SELECT *
     FROM customers
-    WHERE country = 'Germany';
+    WHERE score > 600;
+```
+ans. 
+``` sql
+    SELECT *
+    FROM customers
+    WHERE score < 600;
 ```

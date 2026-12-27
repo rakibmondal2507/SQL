@@ -1,4 +1,4 @@
-1. Create an empty table called employees with these columns:
+1. Create an empty table called new_employees with these columns:
 - employee_id
 - first_name
 - last_name
@@ -6,10 +6,10 @@
 Ans.
 ```sql
 create table new_employees (
-	employee_id varchar(50),
+	employee_id INT PRIMARY KEY,
 	first_name varchar(50),
 	last_name varchar (50),
-	salary int
+	salary DECIMAL(10,2)
 )
 ```
 
@@ -46,7 +46,7 @@ ans.
 CREATE TABLE departments
 (	
 	department_id INT NOT NULL,
-	department_name VARCHAR NOT NULL
+	department_name VARCHAR(100) NOT NULL
 )
 ```
 
@@ -97,7 +97,7 @@ ans.
 CREATE TABLE courses (
 course_id INT NOT NULL,
 course_name VARCHAR(100) NOT NULL,
-course_duration VARCHAR(50) NOT NULL,
+course_duration INT NOT NULL,
 CONSTRAINT pk_courses PRIMARY KEY (course_id)
 )
 ```
@@ -119,9 +119,9 @@ ans.
 ```sql
 CREATE TABLE vehicles (
 vehicle_id INT NOT NULL,
-registration_number VARCHAR(100) NOT NULL,
+registration_number VARCHAR(100) NOT NULL UNIQUE,
 brand VARCHAR(50) NOT NULL,
-manufacturing_year DATE,
+manufacturing_year SMALLINT,
 CONSTRAINT pk_vehicles PRIMARY KEY (vehicle_id)
 )
 ```

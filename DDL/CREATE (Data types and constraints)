@@ -1,0 +1,23 @@
+11. Create a users table with:
+- user_id as an integer.
+- username as a variable-length string of 50 characters.
+- email as a variable-length string of 100 characters.
+12. Create a staff table where employee ID, employee name, and phone number cannot contain NULL values.
+
+13. Create a accounts table where account_id cannot be NULL, but date_of_birth can be NULL.
+
+14. Create a library_members table. The member ID, member name, and phone number must be required. Date of birth is optional.
+
+15. Create a transactions table with:
+- An integer transaction ID.
+- A decimal transaction amount.
+- A date for the transaction.
+16. Create a contacts table with a phone number that can store +91, spaces, and other special characters.
+
+17. Create a products_inventory table where product name is required, but description is optional.
+
+18. Create a table called teachers with a named primary key constraint on teacher_id.
+
+19. Create a table called employees_details with a primary key on employee_id and NOT NULL constraints on first name and email.
+
+20. Create a table called online_orders with a primary key constraint named PK_online_orders on order_id. Include customer name, order date, and total amount.
